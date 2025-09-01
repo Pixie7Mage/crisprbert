@@ -1,4 +1,6 @@
 import numpy as np
+import pickle
+
 def loadData(file_path):
     label, Negative, Positive = [], [], []
     with open(file_path, 'r', encoding='utf-8') as f:
@@ -13,10 +15,7 @@ def loadData(file_path):
                 Positive.append([items[0],label_item])
             label.append(label_item)
     return Negative, Positive, label
-<<<<<<< HEAD
-=======
 
-import pickle
 def loadData_pickle(file_path):
     with open(file_path, 'rb') as f:
         data = pickle.load(f)
@@ -35,4 +34,3 @@ def loadData_pickle(file_path):
         label.append(label_item)
 
     return Negative, Positive, label
->>>>>>> 2d74038 (figure update)
